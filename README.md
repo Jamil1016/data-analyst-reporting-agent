@@ -3,7 +3,7 @@
 Open-source reference implementation of the **schema-aware NL→SQL agent** pattern.
 
 The production version of this system runs privately at my employer at the scale described on the portfolio case study:
-https://jamilmendez.dev/projects/data-analyst-reporting-agent
+https://jamil-mendez.vercel.app/projects/data-analyst-reporting-agent
 
 This repository will contain a **clean-room implementation** on synthetic data, designed for public consumption — same architecture, same techniques, my IP.
 
